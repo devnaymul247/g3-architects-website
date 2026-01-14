@@ -91,7 +91,7 @@
 }
 
 /* Teams section styles */
-.main {
+main {
   max-width: 1440px;
   margin: 0 auto;
 }
@@ -117,8 +117,45 @@
   color: rgba(255, 144, 14, 1);
 }
 
+/* Fact section styles  */
+.fact-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0 60px;
+}
+.fact-section {
+  margin-bottom: 180px;
+}
+.fact-section p {
+  max-width: 542px;
+}
+.fact {
+  border: 1px solid rgba(255, 144, 14, 1);
+  width: 240px;
+  height: 240px;
+  border-radius: 8px;
+  text-align: center;
+  padding: 40px;
+}
+.fact h4 {
+  margin: 0;
+}
+
+/* Our sponsors section styles */
+.sponsor-info {
+  max-width: 540px;
+  margin: 50px auto;
+  text-align: center;
+}
+.sponsor-logos {
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin: 50px 0;
+}
+
 /* Responsive style  */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 576px) {
   .navbar {
     flex-direction: column;
   }
@@ -135,12 +172,19 @@
     flex-direction: column;
     padding: 40px 20px;
   }
-  .team-image-container {
+  .team-image-container, .fact-container {
   grid-template-columns: repeat(1, 1fr);
   padding: 40px 30px;
 }
+  .team-image-container, .fact-container {
+  justify-items: center;
+  gap: 20px;
+}
 .our-features {
   margin-left: 30px;
+}
+.sponsor-logos, .nav-links {
+  flex-direction: column;
 }
 }
 
@@ -150,6 +194,10 @@
     padding: 40px 20px;
 }
   .our-features {
-  margin-left: 30px;
+    margin-left: 30px;
+}
+  .team-image-container, .fact-container {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 40px 30px;
 }
 }
