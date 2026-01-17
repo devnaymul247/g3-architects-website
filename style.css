@@ -142,6 +142,23 @@ main {
 font-weight: 600;
 line-height: 23px;
 }
+.features-RS button {
+  font-size: 65px;
+  font-weight: 700;
+  line-height: 40px;
+  color: white;
+  background-color: rgba(255, 144, 14, 1);
+  border: none;
+  border-radius: 8px;
+  padding: 45px 42px;
+  margin-top: -200px;
+  margin-left: -100px;
+}
+.features-RS button span {
+  font-size: 25px;
+  font-weight: 500;
+  color: white;
+}
 
 /* Fact section styles  */
 .fact-container {
